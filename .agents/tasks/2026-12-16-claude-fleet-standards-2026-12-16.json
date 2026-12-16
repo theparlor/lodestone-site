@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../lodestone-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "c92a622",
+  "objective": "Close the fleet-standards gaps: a site check that runs before every land (robots tags, banned glyphs), a root CONTEXT.md with the class declaration, handoff enforcement, and a clean README",
+  "owned_paths": [
+    "tools/site_check.py",
+    "tests/test_site_check.py",
+    "CONTEXT.md",
+    "README.md",
+    ".agents/repository-policy.json"
+  ],
+  "started": "2026-12-16T12:33:31-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:38:41-05:00"
+}
